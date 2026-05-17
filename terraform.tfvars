@@ -1,6 +1,6 @@
 aws_region     = "ap-south-1"   # Mumbai
-aws_access_key = "AKIA6Q33D2YFIAR6TXG6"
-aws_secret_key = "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"
+aws_access_key = ""
+aws_secret_key = ""
 
 instance_name = "terraform-ec2"
 instance_type = "t3.medium"
