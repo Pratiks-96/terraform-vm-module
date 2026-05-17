@@ -1,0 +1,163 @@
+================================================================================
+SRE AUDIT REPORT FOR 20.193.130.4
+================================================================================
+
+
+### Hostname
+
+ansible-node
+--------------------------------------------------------------------------------
+
+### Current Time
+
+Sun May 17 11:50:30 UTC 2026
+--------------------------------------------------------------------------------
+
+### Uptime
+
+11:50:30 up 29 min,  2 users,  load average: 0.00, 0.00, 0.00
+--------------------------------------------------------------------------------
+
+### OS Version
+
+PRETTY_NAME="Ubuntu 24.04.4 LTS"
+--------------------------------------------------------------------------------
+
+### Kernel
+
+6.17.0-1013-azure
+--------------------------------------------------------------------------------
+
+### CPU Load
+
+top - 11:50:31 up 29 min,  2 users,  load average: 0.00, 0.00, 0.00
+--------------------------------------------------------------------------------
+
+### Memory Usage
+
+total        used        free      shared  buff/cache   available
+Mem:            7888         550        7236           4         347        7337
+Swap:              0           0           0
+--------------------------------------------------------------------------------
+
+### Disk Usage
+
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        29G  2.7G   26G  10% /
+--------------------------------------------------------------------------------
+
+### Logged In Users
+
+azureuser pts/1        2026-05-17 11:40 (223.185.40.168)
+--------------------------------------------------------------------------------
+
+### All Users
+
+root
+daemon
+bin
+sys
+sync
+games
+man
+lp
+mail
+news
+uucp
+proxy
+www-data
+backup
+list
+irc
+_apt
+nobody
+systemd-network
+systemd-timesync
+dhcpcd
+messagebus
+syslog
+systemd-resolve
+uuidd
+tss
+sshd
+pollinate
+tcpdump
+landscape
+fwupd-refresh
+polkitd
+_chrony
+azureuser
+--------------------------------------------------------------------------------
+
+### Sudo Users
+
+sudo:x:27:azureuser
+--------------------------------------------------------------------------------
+
+### SSH Authorized Keys
+
+ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABgQDVix954uoMJOtKmrq9Bg0dbBp+cS0YFZfG0VZlp+/orf6V8S4Sb0JTXbzKZ/lc/oZXf7yu5/kOGawr+hvay+Kpc2r8yOA5dknu8aCH9MHQq/1qPHj8T1UfY+Fn/zkSgu4s8ReW/IteMNq77YUnMrtjWpV15Yk+oARw5QTNG27xzUwDr783whELSP9HV3VuZ5gUfRaXmYkgYVGmQgKAkT8oRlbpKpjZk3re4OR1wvfNbCSFqOZkSYjxS9gbo1wjdTdKNJYahBPFOQwjFcv2Fj8Y+ucVJj0SbFB0m5jJnykRttHIuPm3yYd3ziuG58wqZbH0sD5tdPnend6eK3RZhQWSu/Nqt8KztOChpSGOaT8XESqxSdxLr35oX5yYVdN+WNkH6P/Ynbp3sY2U9LOrHvWtmKtX9j+zrc13Dg4fqVrsvgAJTj4R/36pFRbthyd9tCZ5IOxjKTK3/dF11niWnBLIacGNvDJr8hXOuAlLKyN4CDIZWNKwnx6XnczlFDuP3KE=
+
+ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAACAQCvlN2hind3xDZ8gcWGNGyJuY4vGvRctSwdbh7Bm4zXdcFswsh0sV4EEx86HzV+rkNKStoCuajMpkMEz1FecL2PzS3YKGTGYnhrNLFtdT//7sYyResqjvuetHaJRJ1EEXgf0mB105qW0hL/Vl5S1JI5q0IuUuZpiY1xWj+iiIa+ncyI2lEV4nnW2X8VoZwGtSAGNV8J1v0HkrxYFNUxEJwRQVkgpGZ8X2H8r6kYSxhCJNrZuU1o4UbtB7GJR7Vb4HyYqKM/BgDgLkqVZl3PFw/7/ySx6yDlsxxuFWT0Cuuisw8GumXdv9u/YSdM+CKRAShCPEtHobtcNwECmvqCW6/VM28r3WdWOZJ2xWvh1Q9t6iuIqbx/NuBBaGv8ZMR3bNIrbS5/WlQmxrwrTS0Fh7yvzVXllIxTUqt0y04c0vEOyGhj6RU46nfrKPfoCordPcTD1Le0q8UneoQe9i5CqIDDZKCk3wDI9mfdKY04JiajXZqLmLNZK6yayYrj2all4KcPHPPHlzWKJXG41BAQ2gmPCN6lq7JkVBKS5vWrpEsOwQ0jP44akk5mi/rugc/wa1UEAo+/83uJThC5Iry37glfoBcfTcLWMhJzE80uYJNRrx4hKFiULC3GjCjmqXh5LEHkWLOgPw4cUE47FF0Ed58yUmFohPTnQn2V1BHD8XfZjQ==
+--------------------------------------------------------------------------------
+
+### Recent SSH Logins
+
+2026-05-17T10:52:57.805480+00:00 ansible-node sshd[1498]: Accepted publickey for azureuser from 20.219.216.180 port 40676 ssh2: RSA SHA256:P/Zczn0AbuJvM1oc00LIwiagO5OqnbzikokzfnFUAKc
+2026-05-17T10:55:55.564269+00:00 ansible-node sshd[1977]: Accepted publickey for azureuser from 20.219.216.180 port 41288 ssh2: RSA SHA256:P/Zczn0AbuJvM1oc00LIwiagO5OqnbzikokzfnFUAKc
+2026-05-17T10:57:35.202852+00:00 ansible-node sshd[2094]: Accepted publickey for azureuser from 20.219.216.180 port 38320 ssh2: RSA SHA256:P/Zczn0AbuJvM1oc00LIwiagO5OqnbzikokzfnFUAKc
+2026-05-17T11:00:56.634814+00:00 ansible-node sshd[2238]: Accepted publickey for azureuser from 20.219.216.180 port 35358 ssh2: RSA SHA256:P/Zczn0AbuJvM1oc00LIwiagO5OqnbzikokzfnFUAKc
+2026-05-17T11:04:04.256427+00:00 ansible-node sshd[2486]: Accepted publickey for azureuser from 20.219.216.180 port 39876 ssh2: RSA SHA256:P/Zczn0AbuJvM1oc00LIwiagO5OqnbzikokzfnFUAKc
+2026-05-17T11:21:13.934508+00:00 ansible-node sshd[949]: Accepted publickey for azureuser from 223.185.40.168 port 3195 ssh2: RSA SHA256:tBHbu//L9Vs0n5AXMDkYqyDowPh/5gLRLe50QRMt1nI
+2026-05-17T11:40:24.539913+00:00 ansible-node sshd[1425]: Accepted publickey for azureuser from 223.185.40.168 port 5102 ssh2: RSA SHA256:tBHbu//L9Vs0n5AXMDkYqyDowPh/5gLRLe50QRMt1nI
+2026-05-17T11:42:04.967680+00:00 ansible-node sshd[1573]: Accepted publickey for azureuser from 20.219.216.180 port 48848 ssh2: RSA SHA256:P/Zczn0AbuJvM1oc00LIwiagO5OqnbzikokzfnFUAKc
+2026-05-17T11:50:30.150707+00:00 ansible-node sshd[1707]: Accepted publickey for azureuser from 20.219.216.180 port 32912 ssh2: RSA SHA256:P/Zczn0AbuJvM1oc00LIwiagO5OqnbzikokzfnFUAKc
+2026-05-17T11:50:31.380489+00:00 ansible-node sudo: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/grep 'Accepted publickey' /var/log/auth.log
+--------------------------------------------------------------------------------
+
+### Nginx Status
+
+inactive
+not installed
+--------------------------------------------------------------------------------
+
+### Docker Status
+
+inactive
+not installed
+--------------------------------------------------------------------------------
+
+### Kubelet Status
+
+inactive
+not installed
+--------------------------------------------------------------------------------
+
+### SSH Status
+
+active
+--------------------------------------------------------------------------------
+
+### Listening Ports
+
+Netid State  Recv-Q Send-Q Local Address:Port Peer Address:PortProcess
+udp   UNCONN 0      0         127.0.0.54:53        0.0.0.0:*          
+udp   UNCONN 0      0      127.0.0.53%lo:53        0.0.0.0:*          
+udp   UNCONN 0      0      10.0.0.7%eth0:68        0.0.0.0:*          
+udp   UNCONN 0      0          127.0.0.1:323       0.0.0.0:*          
+udp   UNCONN 0      0              [::1]:323          [::]:*          
+tcp   LISTEN 0      4096         0.0.0.0:22        0.0.0.0:*          
+tcp   LISTEN 0      4096   127.0.0.53%lo:53        0.0.0.0:*          
+tcp   LISTEN 0      4096      127.0.0.54:53        0.0.0.0:*          
+tcp   LISTEN 0      4096            [::]:22           [::]:*
+--------------------------------------------------------------------------------
+
+### Docker Containers
+
+Docker not installed
+--------------------------------------------------------------------------------
+
+### Kubernetes Nodes
+
+kubectl not installed
+--------------------------------------------------------------------------------
